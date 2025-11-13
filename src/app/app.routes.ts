@@ -4,6 +4,7 @@ import { Contacts } from './contacts/contacts';
 import { Board } from './board/board';
 import { BoardCard } from './board/board-card/board-card';
 import { AddTask } from './board/add-task/add-task';
+import { AddTaskMobile } from './board/add-task-mobile/add-task-mobile';
 
 export const routes: Routes = [
   { path: '', component: Contacts },
@@ -15,4 +16,6 @@ export const routes: Routes = [
   { path: 'board', component: Board },
   { path: 'sprint2-demo-card', component: BoardCard },
   { path: 'sprint2-demo-add', component: AddTask },
+  // mobile add-task
+  { path: 'add-task-mobile', component: AddTaskMobile},
 ];
